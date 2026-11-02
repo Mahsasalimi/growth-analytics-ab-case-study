@@ -1,0 +1,7 @@
+pandas
+numpy
+scipy
+matplotlib
+pyarrow
+pandas-gbq
+pydata-google-auth
